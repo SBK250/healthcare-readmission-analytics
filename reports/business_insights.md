@@ -1,51 +1,58 @@
-# Business Insights
-
-## 1. Readmission Overview
-
-- 53.9% of patients were not readmitted.
-- 46.1% of patients experienced at least one readmission.
-- 11.2% were readmitted within 30 days.
-
-## 2. Age Distribution
-
-- Most patients belong to the 60–80 age groups.
-- Older patients appear more frequently in the dataset and may require closer post-discharge monitoring.
-
-## 3. Missing Data
-
-- The `weight` column contains a large number of missing values.
-- `payer_code` and `medical_specialty` also have substantial missing information.
-
-# Healthcare Readmission Analytics
+# 🏥 Healthcare Readmission Analytics
 
 ## Executive Summary
 
-This project analyzed 101,766 hospital encounters to identify factors influencing patient readmission.
+This project analyzes **101,766 hospital encounters** to understand patterns associated with patient readmission. The goal is to identify opportunities for improving patient care and reducing avoidable hospital readmissions through data-driven insights.
 
 ---
 
-## Key Findings
+# Key Findings
 
-### Readmission
+## 1. Readmission Overview
 
-- 53.9% were not readmitted.
-- 34.9% returned after 30 days.
-- 11.2% returned within 30 days.
+- **53.9%** of patients were **not readmitted**.
+- **34.9%** of patients were readmitted **after 30 days**.
+- **11.2%** of patients were readmitted **within 30 days**.
 
-### Age
+These results indicate that nearly half of the patients experienced a subsequent hospital admission, highlighting the importance of effective discharge planning and follow-up care.
 
-- Most patients are older than 60.
-- Older patients appear more likely to experience readmission.
+---
 
-### Hospital Stay
+## 2. Patient Age Distribution
 
-- Longer hospital stays appear associated with higher readmission rates.
+- The largest proportion of patients falls within the **60–80 years** age range.
+- Older adults represent a significant portion of the hospitalized population and may benefit from additional post-discharge support.
 
-### Diabetes Medication
+---
 
-- Most patients received diabetes medication.
-- Insulin treatment patterns vary considerably.
+## 3. Data Quality
 
-### Recommendation
+The dataset contains several columns with substantial missing values.
 
-Hospitals should prioritize post-discharge monitoring for elderly patients and those with extended hospital stays to reduce avoidable readmissions.
+Major columns requiring attention include:
+
+- `weight`
+- `payer_code`
+- `medical_specialty`
+
+These fields require appropriate handling before developing predictive machine learning models.
+
+---
+
+# Business Recommendations
+
+Based on the current analysis:
+
+1. Strengthen discharge planning for patients identified as being at higher risk of readmission.
+2. Prioritize follow-up programs for older adults after hospital discharge.
+3. Improve the completeness of important clinical fields such as weight and medical specialty.
+4. Continue exploratory analysis to identify additional factors associated with readmission risk.
+
+---
+
+# Next Steps
+
+- Perform advanced exploratory data analysis (EDA)
+- Engineer predictive features
+- Build machine learning models to predict patient readmission
+- Develop an interactive dashboard for healthcare stakeholders
